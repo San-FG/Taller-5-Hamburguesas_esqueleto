@@ -1,0 +1,3 @@
+queso;2000
+tocineta;3000
+queso;2500

@@ -1,0 +1,4 @@
+Hamburguesa;12000
+Papas;5000
+Gaseosa;3000
+Perro;10000

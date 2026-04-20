@@ -1,0 +1,2 @@
+Combo1;10%;Hamburguesa;Papas
+Combo1;20%;Hamburguesa;Gaseosa

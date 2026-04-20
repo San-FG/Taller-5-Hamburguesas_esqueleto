@@ -1,0 +1,3 @@
+Hamburguesa;12000
+Papas;5000
+Hamburguesa;13000

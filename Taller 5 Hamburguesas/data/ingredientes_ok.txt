@@ -1,0 +1,4 @@
+queso;2000
+tocineta;3000
+cebolla;1000
+tomate;500
